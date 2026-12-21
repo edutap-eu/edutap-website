@@ -50,6 +50,6 @@
     "vitest": "^4.1.10"
   },
   "overrides": {
-    "cookie": "2.0.1"
+    "cookie": "2.0.2"
   }
 }
